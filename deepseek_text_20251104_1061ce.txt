@@ -1,0 +1,25 @@
+agroclimathub/
+├── 📦 packages/
+│   ├── 🎪 api-gateway/
+│   ├── 🔐 auth-service/
+│   ├── 👥 user-service/
+│   ├── 📦 product-service/
+│   ├── 💬 chat-service/
+│   └── 💰 payment-service/
+├── 🖥 apps/
+│   ├── 🌐 web-frontend/
+│   ├── 📱 mobile-app/
+│   └── 🖥 admin-panel/
+├── 🔧 shared/
+│   ├── types/           # общие TypeScript типы
+│   ├── utils/           # утилиты
+│   └── config/          # конфигурации
+├── 📚 docs/
+│   ├── api/             # OpenAPI спецификации
+│   └── architecture/    # архитектурные решения
+├── 🐳 docker/
+│   ├── docker-compose.yml
+│   └── Dockerfile.*
+└── ⚙️ tools/
+    ├── ci-cd/
+    └── scripts/
